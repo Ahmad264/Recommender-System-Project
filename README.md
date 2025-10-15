@@ -21,7 +21,7 @@ This project demonstrates three different recommendation algorithms:
 
 ## 📁 Project Structure
 music-recommendation-project/  
-├── music_recommender_system.py  
+├── music_recommender_system.ipynb  
 ├── README.md 
 └── requirements.txt 
 
